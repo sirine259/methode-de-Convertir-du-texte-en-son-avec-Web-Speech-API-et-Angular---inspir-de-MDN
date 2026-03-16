@@ -1,0 +1,94 @@
+﻿* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #0b1220;
+  color: #e5e7eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+h1 { font-size: 20px; font-weight: 700; }
+.muted { font-size: 12px; color: rgba(229,231,235,0.5); }
+.label { font-weight: 600; font-size: 13px; }
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.input-row textarea {
+  flex: 1;
+  min-height: 80px;
+  resize: vertical;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(0,0,0,0.3);
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  line-height: 1.5;
+}
+
+.input-row textarea:focus {
+  border-color: rgba(59,130,246,0.9);
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.btn-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+  flex-shrink: 0;
+}
+
+.btn-icon.play { background: rgba(59,130,246,0.85); color: white; }
+.btn-icon.stop { background: rgba(239,68,68,0.8); color: white; }
+.btn-icon:hover:not(:disabled) { opacity: 0.8; }
+.btn-icon:disabled { opacity: 0.35; cursor: not-allowed; }
+
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(0,0,0,0.3);
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+.hint { font-size: 11px; color: rgba(229,231,235,0.4); }
+.hint code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 4px; }
